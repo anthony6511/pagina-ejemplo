@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Página Ejemplo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>Mi Página Ejemplo</h1>
+    <nav>
+      <a href="#inicio">Inicio</a>
+      <a href="#acerca">Acerca</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <button id="toggleTheme" aria-label="Cambiar tema">🌙</button>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <img src="hero.jpg" alt="Imagen principal" />
+      <div class="hero-text">
+        <h2 id="saludo">¡Hola!</h2>
+        <p>Plantilla mínima en HTML + CSS + JS lista para personalizar.</p>
+        <a class="btn" href="#acerca">Conoce más</a>
+      </div>
+    </section>
+
+    <section id="acerca" class="container">
+      <h3>Acerca</h3>
+      <p>
+        Modifica colores, textos e imágenes a tu gusto. El botón activa modo
+        claro/oscuro usando JavaScript.
+      </p>
+      <div class="grid">
+        <article class="card"><h4>Rápido</h4><p>Sin dependencias.</p></article>
+        <article class="card"><h4>Simple</h4><p>Estructura plana.</p></article>
+        <article class="card"><h4>Ligero</h4><p>Ideal para Apache.</p></article>
+      </div>
+    </section>
+
+    <section id="contacto" class="container">
+      <h3>Contacto</h3>
+      <form class="contact">
+        <label>Nombre
+          <input type="text" placeholder="Tu nombre" required />
+        </label>
+        <label>Mensaje
+          <textarea placeholder="Escribe algo..." required></textarea>
+        </label>
+        <button type="submit" class="btn">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <small>© <span id="anio"></span> Mi Página Ejemplo</small>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
